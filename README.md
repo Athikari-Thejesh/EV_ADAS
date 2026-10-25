@@ -8,9 +8,7 @@ A modular embedded firmware project built on the \*\*STM32F103C8T6 (ARM Cortex-M
 The system combines vehicle monitoring, multi-sensor ultrasonic distance measurement, ADAS decision logic, fault handling, UART-based diagnostics, and a Python monitoring dashboard.
 
 
-
 \## Overview
-
 
 
 This project demonstrates the development of a structured embedded firmware application for an EV monitoring and ADAS prototype.
@@ -269,9 +267,7 @@ Separating EV control from ADAS processing keeps vehicle monitoring and warning 
 ADAS Module
 
 
-
 Files:
-
 
 
 Core/Inc/adas.h
@@ -287,9 +283,7 @@ The ADAS module processes sensor information and evaluates warning conditions.
 The project contains logic for:
 
 
-
 Forward Collision Warning (FCW)
-
 
 
 The forward ultrasonic sensor is used to monitor the distance between the vehicle and an obstacle.
