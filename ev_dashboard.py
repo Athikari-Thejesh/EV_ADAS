@@ -1,8 +1,8 @@
 """
-EV ADAS Python Dashboard — Phase 9
+EV ADAS Python Dashboard 
 Reads UART telemetry from STM32 Blue Pill / PICSimLab
-Run: python dashboard.py --port COM3
-     python dashboard.py --demo        (no hardware needed)
+Run: python python.py --port COM1
+    
 """
 
 import argparse
